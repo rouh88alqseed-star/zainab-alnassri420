@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Device Information</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background:#f6f8fa;
+      padding:20px;
+      margin:0;
+    }
+    .card{
+      max-width:520px;
+      margin:20px auto;
+      background:#fff;
+      border:2px solid #0f766e;
+      border-radius:16px;
+      padding:18px;
+      box-shadow:0 10px 24px rgba(0,0,0,.08);
+      text-align:left;
+    }
+    h2{
+      margin:0 0 14px;
+      text-align:center;
+      color:#0f766e;
+    }
+    .row{
+      display:flex;
+      gap:10px;
+      align-items:flex-start;
+      padding:10px 0;
+      border-bottom:1px solid #e5e7eb;
+      font-size:14px;
+    }
+    .row:last-child{ border-bottom:0; }
+    .label{
+      min-width:200px;
+      font-weight:700;
+      color:#0f172a;
+    }
+    .value{
+      flex:1;
+      direction:ltr;
+      font-weight:700;
+      color:#111827;
+      word-break:break-word;
+    }
+
+    /* Warning style */
+    .warning{
+      margin-top:16px;
+      padding:12px;
+      border:1px solid #fecaca;
+      background:#fef2f2;
+      color:#991b1b;
+      border-radius:12px;
+      font-size:13px;
+      line-height:1.6;
+      display:flex;
+      gap:8px;
+      align-items:flex-start;
+    }
+    .warning .icon{
+      font-size:18px;
+      line-height:1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>Device Info</h2>
+
+    <!-- المعلومات الأساسية -->
+    <div class="row"><div class="label">Device Type</div><div class="value">Desktop</div></div>
+    <div class="row"><div class="label">Device Name</div><div class="value">Dell OptiPlex 7000</div></div>
+    <div class="row"><div class="label">PC Name</div><div class="value">DSK-2024-00440</div></div>
+
+    <!-- الأرقام التسلسلية -->
+    <div class="row"><div class="label">CPU Serial Number</div><div class="value">1XWQN34</div></div>
+    <div class="row"><div class="label">Keyboard Serial Number</div><div class="value">CN067YRXPRC003C1AEWT</div></div>
+    <div class="row"><div class="label">Mouse Serial Number</div><div class="value">CN-0DMV3P-CH400-41A-0B9L-A01</div></div>
+    <div class="row"><div class="label">Screen Serial Number</div><div class="value">CN0WNW2XTV2004221TQB</div></div>
+    <div class="row"><div class="label">Phone Serial Number</div><div class="value">20EZ1FHN70AABA4B</div></div>
+
+    <!-- التنبيه -->
+    <div class="warning">
+      <div class="icon">⚠️</div>
+      <div>
+        تنبيه: هذا الجهاز عهدة رسمية، ويُمنع نقله أو استبداله دون موافقة قسم تقنية المعلومات.
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
